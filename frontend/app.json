@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "GateGuard",
+    "slug": "gateguard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "newArchEnabled": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "GateGuard uses the camera to capture visitor photos for face recognition."
+      }
+    },
+    "android": {
+      "package": "com.gateguard.app",
+      "newArchEnabled": false,
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#4f46e5",
+          "icon": "./assets/notification-icon.png"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "GateGuard uses the camera to capture visitor photos for face recognition."
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}

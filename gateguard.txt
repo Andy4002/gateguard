@@ -1,0 +1,6 @@
+Push notification feature for the app, so that every important event is notified to user and so that he/she has notification of latest info 
+fix single approval and reduce wait time (the app can only process one user till the user approves request stopping the guard from adding another visitor, make a feature of pending request queue that gets cleaned after 1 day so that the next visitor can be added immediately after one visitor info is added)
+Add members option in owner/user dashboard (add a feature so that user/owner can add family members or guests/staff/technicians/workers,etc and their face data that have direct access to the society without problem, so that the system directly detects their faces and gives them permission while notifying the user)
+Facial recognition for approval and info filling from storage if face is already in DB
+photo shown in guard and owner/user phone through push notification
+-7d storage of delivery personnel and monthly storage of data for service staff and guests/family members are permanently stored - tiered and tagged storage/data retention 
